@@ -1,5 +1,4 @@
-cd ~/Desktop/checkit-rag
-cat > README.md << 'EOF'
+
 # Checkit Investment Reasoning Engine
 
 AI-powered RAG system for equity research — analyzes earnings call transcripts and SEC financial data.
@@ -33,8 +32,4 @@ npm run dev  # runs on port 5173
 ```bash
 python test_checkit.py  # 50/50 tests
 ```
-EOF
 
-git add README.md
-git commit -m "docs: Add README with setup instructions"
-git push
